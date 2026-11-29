@@ -4,6 +4,18 @@
   <strong>Financial Crime & Compliance Specialist | LL.B. (Hons) | CAMS Candidate | Risk Analytics</strong>
 </p>
 
+
+
+## <p align="center"> <img align="center" src="https://media.tenor.com/y_bEotJcoIkAAAAC/yoni-yoni-beer.gif" width="850" height="400"/></p>
+
+
+
+
+
+
+
+
+
 ### About Me
 
 ```javascript
@@ -33,3 +45,18 @@ const SamNg = {
     "Multilingual (English, Mandarin, Cantonese, Malay)"
   ]
 };
+```
+
+![](https://komarev.com/ghpvc/?username=yeexng&color=green)
+
+[![Linkedin: SamNg](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/samyxng/)](https://www.linkedin.com/in/samyxng/)
+
+[![GitHub SamNg](https://img.shields.io/github/followers/samyxng?label=follow&style=social)](https://github.com/yeexng)
+
+
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" alt="Github Stats" />
+
+</p>
